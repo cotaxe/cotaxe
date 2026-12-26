@@ -1,7 +1,5 @@
 # 💫 About Me:
-Hey Folks! 👋<br>This is Ujjwal Yadav, a Backend Engineer with 2+ years of experience in backend support, production systems, and scalable communication platforms. Currently working with Exotel India, where I handle backend operations, Linux servers, troubleshooting, and large-scale customer communication systems.<br>I’m passionate about Software Engineering, Backend Development, AI, Automation, and building reliable systems that solve real-world problems. Skilled in Python, SQL, Linux, REST APIs, Git, and production support, with hands-on experience in debugging, server-side operations, and technical problem-solving.<br>Always excited to learn new technologies, collaborate with talented people, and work on impactful
-
-
+Hey Folks! 👋<br>This is Ujjwal Yadav, a Backend Engineer with 2+ years of experience in backend Engineering Im here to have fun and chill.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Ujjwal.rao_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ujjwalcpp/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@cotaxe2942/streams) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cotaxemath@gmail.com) 
 
